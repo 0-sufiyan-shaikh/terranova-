@@ -131,9 +131,11 @@ terranova/
 
 ---
 
-## 📸 Screenshots
+## 📸 Preview
 
-> Visit the [live demo](https://demo-real-estate-website-7pyg.vercel.app/) to experience the full site, including the video hero and interactive portfolio filter.
+[![Landing Page Preview](https://image.thum.io/get/width/1280/https://demo-real-estate-website-7pyg.vercel.app/)](https://demo-real-estate-website-7pyg.vercel.app/)
+
+> Click the image above to visit the live site and experience the video hero and interactive portfolio filter.
 
 ---
 
